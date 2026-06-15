@@ -1,32 +1,50 @@
-# Django_blog
+# Django Blog
 
-A blog application made on Django.
+A fully-featured blog application built with Django.
 
-![ezgif com-video-to-gif](https://user-images.githubusercontent.com/38559396/55287491-12c4de80-53c7-11e9-8c6a-3f02b79ba9ca.gif)
+## Features
 
-**Release 1.0** -Blog application made with Django, To learn more read https://djangocentral.com/building-a-blog-application-with-django
+This application has been significantly enhanced from its original version and now includes full user management and content authoring capabilities:
 
-**Release 2.0** - Comments system added. To learn more read - https://djangocentral.com/creating-comments-system-with-django/
+- **User Authentication:** Secure registration, login, and profile management.
+- **Content Creation:** Authenticated users can create, edit, and delete their own blog posts.
+- **Draft & Publish Workflow:** Save posts as drafts, edit them later, and publish when ready.
+- **User Dashboard:** Dedicated "My Posts" workspace for users to manage their articles.
+- **Authenticated Comments:** Users can comment on blog posts, with comments securely tied to user profiles.
+- **Rich Text Editing:** Integration with Django Summernote for WYSIWYG editing.
+- **Modern UI:** Styled using Django Crispy Forms with Bootstrap 5.
+- **SEO & Discovery:** Built-in sitemaps and RSS feeds.
+- **Pagination & Assets:** Efficient pagination and static assets management.
 
-![Peek 2019-10-15 11-41](https://user-images.githubusercontent.com/38559396/66840502-c9fcfd80-ef85-11e9-827c-51fa4064a231.gif)
+## Tech Stack
+- Django 5.2
+- SQLite (Default database)
+- Bootstrap 5 (via `crispy-bootstrap5`)
 
-**Release 2.1** - Pagination added, To learn more read - https://djangocentral.com/adding-pagination-with-django/ <br/><br/>
-Static assets management added, To learn more read - https://djangocentral.com/static-assets-in-django/ <br/><br/>
+## Setup & Installation
 
-Wysiwyg editor added, To learn more read - https://djangocentral.com/integrating-summernote-in-django/ <br/><br/>
+1. Clone the repository.
+2. Create a virtual environment and activate it.
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+4. Run migrations:
+   ```bash
+   python manage.py migrate
+   ```
+5. Create a superuser:
+   ```bash
+   python manage.py createsuperuser
+   ```
+6. Start the development server:
+   ```bash
+   python manage.py runserver
+   ```
 
-Sitemap added, To learn more read - https://djangocentral.com/creating-sitemaps-in-django/
-
-Feeds added, To learn more read - https://djangocentral.com/creating-feeds-with-django/
-
-Using Environment Variables In Django, To learn more read - https://djangocentral.com/environment-variables-in-django/
-
-# Deployment
+## Deployment
 
 How To Deploy Django App with Nginx, Gunicorn, PostgreSQL and Let’s Encrypt SSL on Ubuntu - https://djangocentral.com/deploy-django-with-nginx-gunicorn-postgresql-and-lets-encrypt-ssl-on-ubuntu/
 
-# Contributors
+## Contributors
 Contributions are welcome, and they are greatly appreciated! Every little bit helps, and credit will always be given.<br/><br/>
-
-Please star the repo and feel free to make pull requests. <br/><br/>
-<a href='https://ko-fi.com/J3J617AIN' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://az743702.vo.msecnd.net/cdn/kofi4.png?v=2' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
