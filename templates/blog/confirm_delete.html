@@ -1,0 +1,37 @@
+{% extends 'base.html' %} {% block content %}
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6 card shadow border-0 mb-5 bg-white rounded">
+      <div class="card-body text-center p-5">
+        <h2 class="text-danger font-weight-bold mb-4">
+          Are you absolutely sure?
+        </h2>
+        <p class="text-secondary mb-4">
+          You are about to permanently delete your post: <br />
+          <strong class="text-dark">"{{ post.title }}"</strong>
+        </p>
+        <div class="alert alert-warning small text-left" role="alert">
+          <strong>Warning:</strong> This action cannot be undone. This post,
+          along with all associated user comments, will be completely erased
+          from the database.
+        </div>
+        <hr class="my-4" />
+
+        <form method="post">
+          {% csrf_token %}
+          <a
+            href="{% url 'user_posts' username=user.username %}"
+            class="btn btn-secondary px-4 mr-2"
+            >Cancel</a
+          >
+          <button type="submit" class="btn btn-danger px-4 font-weight-bold">
+            Yes, Delete Permanently
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock content %}
